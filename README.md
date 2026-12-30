@@ -11,13 +11,13 @@ Repository documentation and organization-wide community infrastructure for **Gi
 In GitHub Organizations, a repository named `.github` serves two distinct roles:
 
 1. **Organization Profile (`profile/README.md`):** GitHub renders [profile/README.md](profile/README.md) as the public landing page for [github.com/GDC-Parul-University](https://github.com/GDC-Parul-University). Its artwork lives alongside it in [profile/assets/](profile/assets/).
-2. **Default Community Health Files:** GitHub automatically uses supported community health files placed in this repository (`CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SUPPORT.md`, `SECURITY.md`, `PULL_REQUEST_TEMPLATE.md`, and `ISSUE_TEMPLATE/`) as organization-wide defaults for repositories that do not define their own local versions.
+2. **Default Community Health Files:** GitHub automatically uses supported community health files placed in this repository (`CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SUPPORT.md`, `SECURITY.md`, `PULL_REQUEST_TEMPLATE.md`, and `.github/ISSUE_TEMPLATE/`) as organization-wide defaults for repositories that do not define their own local versions.
 
 ### Important technical distinction
 
 Not every GitHub configuration file is inherited globally from `.github`:
 
-- **Supported defaults (inherited when absent locally):** `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SUPPORT.md`, `SECURITY.md`, `PULL_REQUEST_TEMPLATE.md`, and `ISSUE_TEMPLATE/` forms.
+- **Supported defaults (inherited when absent locally):** `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SUPPORT.md`, `SECURITY.md`, `PULL_REQUEST_TEMPLATE.md`, and `.github/ISSUE_TEMPLATE/` forms.
 - **NOT globally inherited (must exist in each target repository):**
   - **GitHub Actions workflows** (`.github/workflows/*.yml`) — must be placed in each repository where automation runs.
   - **`CODEOWNERS` files** — must be configured per repository.
@@ -31,6 +31,12 @@ Repository-specific `CONTRIBUTING.md` or workflow instructions always take prece
 
 ```text
 .github/
+├── .github/
+│   └── ISSUE_TEMPLATE/
+│       ├── bug_report.yml         # Bug report issue form
+│       ├── feature_request.yml    # Feature request issue form
+│       ├── documentation.yml      # Documentation issue form
+│       └── config.yml             # Issue chooser links
 ├── profile/
 │   ├── README.md                  # Public organization profile page
 │   └── assets/                    # Profile banners, cards, GIFs, and sources/
@@ -60,11 +66,6 @@ Repository-specific `CONTRIBUTING.md` or workflow instructions always take prece
 │   ├── moderation-policy.md
 │   ├── decision-making.md
 │   └── leadership-transition.md
-├── ISSUE_TEMPLATE/
-│   ├── bug_report.yml             # Bug report issue form
-│   ├── feature_request.yml        # Feature request issue form
-│   ├── documentation.yml          # Documentation issue form
-│   └── config.yml                 # Issue chooser links
 ├── scripts/
 │   ├── README.md                  # Script maintenance guide
 │   ├── generate-assets.py         # Composites profile assets from sources/
