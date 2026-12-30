@@ -1,0 +1,39 @@
+name: Feature Request
+description: Propose a new feature, enhancement, or documentation improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to improve a GDC Parul University project? Share the problem and your proposed direction below.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: What problem does this solve, or what goal does it enable for users or contributors?
+      placeholder: Currently it is difficult to...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe how you envision this working.
+      placeholder: Add support for...
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any alternative approaches or workarounds you considered.
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution interest
+      options:
+        - label: I would like to work on implementing this if approved.
+          required: false
+        - label: I agree to follow the GDC Parul University Code of Conduct.
+          required: true

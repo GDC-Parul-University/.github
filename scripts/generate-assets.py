@@ -10,8 +10,8 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC = ROOT / "assets" / "sources"
-OUT = ROOT / "assets"
+SRC = ROOT / "profile" / "assets" / "sources"
+OUT = ROOT / "profile" / "assets"
 
 BG = (13, 17, 23)        # #0d1117 (GitHub dark canvas)
 SURFACE = (22, 27, 34)   # #161b22

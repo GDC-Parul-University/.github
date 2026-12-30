@@ -1,0 +1,52 @@
+name: Bug Report
+description: Report a reproducible bug or unexpected behavior
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! Please share clear reproduction details so maintainers can investigate quickly.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear, concise description of the bug and what you expected to happen instead.
+      placeholder: Expected X, but Y happened...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Minimal steps needed to reproduce the issue.
+      placeholder: |
+        1. Run '...'
+        2. Pass input '...'
+        3. Observe error '...'
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, runtime/language version, browser, or commit SHA (if applicable).
+      placeholder: |
+        - OS:
+        - Runtime / Version:
+        - Browser (if applicable):
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Relevant terminal output, stack traces, or screenshots (remove any secrets or tokens).
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submission checklist
+      options:
+        - label: I searched existing issues to make sure this isn't a duplicate.
+          required: true
+        - label: I agree to follow the GDC Parul University Code of Conduct.
+          required: true

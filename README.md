@@ -1,8 +1,8 @@
 <!-- gdc-hero:start -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/gdc-hero-mobile.jpg">
-    <img src="./assets/gdc-hero.jpg" width="100%" alt="GDC Parul University — Open source, together">
+    <source media="(max-width: 600px)" srcset="./profile/assets/gdc-hero-mobile.jpg">
+    <img src="./profile/assets/gdc-hero.jpg" width="100%" alt="GDC Parul University — Open source, together">
   </picture>
 </p>
 <!-- gdc-hero:end -->
@@ -16,11 +16,13 @@
 <p align="center">
   <a href="https://github.com/GDC-Parul-University">Explore repositories</a>
   &nbsp;·&nbsp;
-  <a href="#start-contributing">Start contributing</a>
+  <a href="CONTRIBUTING.md">Contributing guide</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/GDC-Parul-University/.github/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a>
+  <a href="docs/onboarding.md">Onboarding</a>
   &nbsp;·&nbsp;
-  <a href="mailto:gdc@paruluniversity.ac.in">Contact us</a>
+  <a href="CODE_OF_CONDUCT.md">Code of Conduct</a>
+  &nbsp;·&nbsp;
+  <a href="SUPPORT.md">Support</a>
 </p>
 
 ---
@@ -32,13 +34,13 @@ GDC Parul University brings together students, developers, designers, and techno
 Everyone is welcome to participate — whether you are opening your first pull request or maintaining a production codebase.
 
 <p align="center">
-  <img src="./assets/community-collaboration.jpg" width="100%" alt="Community collaboration — students, builders, and mentors working together">
+  <img src="./profile/assets/community-collaboration.jpg" width="100%" alt="Community collaboration — students, builders, and mentors working together">
 </p>
 
 ## What we do
 
 <p align="center">
-  <img src="./assets/pillars.jpg" width="100%" alt="Our focus areas: Open source, Build together, and Learn together">
+  <img src="./profile/assets/pillars.jpg" width="100%" alt="Our focus areas: Open source, Build together, and Learn together">
 </p>
 
 - **Open source** — Explore community repositories, triage issues, and ship real pull requests.
@@ -48,29 +50,37 @@ Everyone is welcome to participate — whether you are opening your first pull r
 ## The Mergekeepers
 
 <p align="center">
-  <img src="./assets/the-mergekeepers.jpg" width="100%" alt="The Mergekeepers — six-member core team">
+  <img src="./profile/assets/the-mergekeepers.jpg" width="100%" alt="The Mergekeepers — six-member core team">
 </p>
 
-Our six-member core team stewards community repositories, guides code reviews, organizes developer sprints, and creates pathways for new contributors to grow.
+Our six-member core team stewards community repositories, guides code reviews, organizes developer sprints, and creates pathways for new contributors to grow. Learn more in [The Mergekeepers charter](docs/mergekeepers.md).
 
 ## Start contributing
 
 <p align="center">
-  <img src="./assets/developer-workflow.jpg" width="100%" alt="Contribution workflow — Explore, Discuss, Build, and Contribute">
+  <img src="./profile/assets/developer-workflow.jpg" width="100%" alt="Contribution workflow — Explore, Discuss, Build, and Contribute">
 </p>
 
 1. **[Explore](https://github.com/GDC-Parul-University)** — Browse our repositories and pick a project or `good first issue` that sparks your interest.
-2. **Discuss** — Read the project `README` and contributing guidelines, then share your approach on the issue before coding.
+2. **Discuss** — Read [CONTRIBUTING.md](CONTRIBUTING.md) and the project's guidelines, then share your approach on the issue before coding.
 3. **Build** — Fork the repository, create a focused branch, write clean changes, and test locally.
 4. **Contribute** — Open a pull request, collaborate on maintainer feedback, and celebrate your merge.
 
 <p align="center">
-  <img src="./assets/first-contribution.jpg" width="100%" alt="Launch your first pull request with GDC Parul University">
+  <img src="./profile/assets/first-contribution.jpg" width="100%" alt="Launch your first pull request with GDC Parul University">
 </p>
 
-## Community principles
+New to Git or GitHub? Start with the [Contributor Onboarding Guide](docs/onboarding.md) or browse the [documentation hub](docs/README.md).
 
-Be respectful, stay curious, give credit, share knowledge, build responsibly, and make space for others. Please read our [Code of Conduct](https://github.com/GDC-Parul-University/.github/blob/main/CODE_OF_CONDUCT.md) before participating.
+## Community health & governance
+
+| Resource | Purpose |
+| --- | --- |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Organization-wide contribution workflow and PR checklist |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Expected behavior, reporting, and community standards |
+| [SUPPORT.md](SUPPORT.md) | Where to ask questions and get help |
+| [SECURITY.md](SECURITY.md) | Private vulnerability reporting policy |
+| [docs/](docs/README.md) | Onboarding, PR workflow, and Mergekeepers documentation |
 
 ## Connect
 
