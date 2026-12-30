@@ -1,18 +1,29 @@
-# GDC Parul University Documentation
+# GDC Parul University Documentation Hub
 
-Welcome to the documentation hub for **GitHub Developer Community — Parul University (GDC Parul University)**.
+Central documentation for **GitHub Developer Community — Parul University (GDC Parul University)**.
 
-## Guides
+## Onboarding & Learning Guides
 
-- **[Contributor Onboarding Guide](./onboarding.md)** — Start here if you are new to Git, GitHub, or open source. Covers local setup, finding `good first issue`s, and opening your first pull request.
-- **[Detailed Contribution Guide](./contributing-guide.md)** — End-to-end engineering workflow, branch naming, commit conventions, testing expectations, and code review etiquette.
-- **[The Mergekeepers](./mergekeepers.md)** — Overview of the six-member core team, maintainer responsibilities, and how community initiatives are stewarded.
+- [Getting Started](./getting-started.md) — What GDC Parul University is, how to participate, and how access works.
+- [Git and GitHub Practical Guide](./git-github-guide.md) — Essential Git commands, branching, forking, PRs, and conflict resolution.
+- [Open Source Guide](./open-source-guide.md) — Licenses, repository structure, code review, and community etiquette.
+- [First Contribution Tutorial](./first-contribution.md) — Step-by-step walkthrough for opening your first pull request.
+- [Community Guidelines](./community-guidelines.md) — Everyday participation norms complementing the Code of Conduct.
+- [Frequently Asked Questions (FAQ)](./faq.md) — Answers to common questions from newcomers.
+- [Curated Learning Resources](./resources.md) — Official documentation and free learning references by domain.
 
-## Community Policies & Templates
+## Community Operations
 
-- [Code of Conduct](../CODE_OF_CONDUCT.md)
+- [Workshop Planning](./operations/workshop-planning.md)
+- [Event Feedback](./operations/event-feedback.md)
+- [Volunteer Onboarding](./operations/volunteer-onboarding.md)
+- [Project Submission](./operations/project-submission.md)
+
+## Root Policies, Templates & Governance
+
 - [Contributing Guidelines](../CONTRIBUTING.md)
+- [Code of Conduct](../CODE_OF_CONDUCT.md)
 - [Support Guide](../SUPPORT.md)
 - [Security Policy](../SECURITY.md)
-- [Pull Request Template](../PULL_REQUEST_TEMPLATE.md)
-- [Issue Templates](../ISSUE_TEMPLATE)
+- [Templates](../templates/README-template.md) (`README-template.md`, `project-proposal.md`, `bug-report-template.md`, `documentation-template.md`, `pull-request-guide.md`)
+- [Proposed Governance](../governance/community-structure.md) (`community-structure.md`, `roles-and-responsibilities.md`, `moderation-policy.md`, `decision-making.md`, `leadership-transition.md`)

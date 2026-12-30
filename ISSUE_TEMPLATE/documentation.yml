@@ -1,0 +1,60 @@
+name: Documentation Issue
+description: Report missing, unclear, or outdated documentation, or suggest a documentation improvement
+title: "[Docs]: "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve our documentation! Please share which document needs attention and what should be updated.
+  - type: input
+    id: docs_title
+    attributes:
+      label: Documentation issue summary
+      description: Concise summary of the documentation gap or improvement.
+      placeholder: "e.g., Clarify Python virtual environment setup in README"
+    validations:
+      required: true
+  - type: input
+    id: affected_docs
+    attributes:
+      label: Affected documentation
+      description: File path, section heading, or page name that is affected.
+      placeholder: "e.g., docs/getting-started.md -> Joining the organization"
+    validations:
+      required: true
+  - type: textarea
+    id: problem_description
+    attributes:
+      label: Description of the problem
+      description: Explain what is missing, inaccurate, broken, or confusing.
+      placeholder: Step 3 currently references an outdated path...
+    validations:
+      required: true
+  - type: textarea
+    id: suggested_improvement
+    attributes:
+      label: Suggested improvement
+      description: Describe or draft the updated wording, structure, or example you recommend.
+      placeholder: Update the command to...
+    validations:
+      required: true
+  - type: textarea
+    id: relevant_links
+    attributes:
+      label: Relevant links
+      description: Links to affected files, related issues, or external reference docs.
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional context
+      description: Any other details or screenshots that would help reviewers.
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Pre-submission checklist
+      options:
+        - label: I checked existing issues to make sure this documentation issue is not a duplicate.
+          required: true
+        - label: I agree to follow the GDC Parul University Code of Conduct.
+          required: true

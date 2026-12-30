@@ -1,33 +1,57 @@
 # Security Policy
 
-**GitHub Developer Community — Parul University (GDC Parul University)** takes the security of our community repositories and tooling seriously. We appreciate responsible disclosure from contributors and security researchers.
+> **Status note:** This security policy describes proposed handling practices for **GitHub Developer Community — Parul University (GDC Parul University)** and requires review by organization maintainers before formal adoption.
+>
+> **Configuration note:** Before publishing or relying on this policy in production repositories, organization owners must verify that **[gdc@paruluniversity.ac.in](mailto:gdc@paruluniversity.ac.in)** is actively monitored for security reports (or update this document with a dedicated security mailbox).
 
-## Reporting a vulnerability
+---
 
-**Please do not report security vulnerabilities through public GitHub issues, pull requests, or discussions.**
+## What qualifies as a security vulnerability
 
-Instead, report them privately via email to:
+Examples of issues that should be reported privately include:
 
-- **Email:** `gdc@paruluniversity.ac.in`
-- **Subject prefix:** `[SECURITY] <repository-name>: <short summary>`
+- Authentication, authorization, or access-control bypasses in community apps or services.
+- Exposed secrets, API keys, credentials, or private tokens in repositories or deployments.
+- Injection vulnerabilities (SQL injection, XSS, command injection, template injection).
+- Remote code execution, privilege escalation, or unsafe deserialization.
+- Sensitive user or student data exposure.
+- Vulnerable dependencies with a concrete exploit path in a GDC repository.
 
-Please include as much helpful detail as possible:
+Non-security bugs (UI glitches, broken links, feature requests, or general build errors) should be reported through normal repository Issues instead.
 
-- The affected repository, branch/commit, or component.
-- A clear description of the vulnerability and potential impact.
-- Step-by-step instructions or a minimal proof of concept to reproduce the issue.
-- Any suggested remediation, if you have one.
+---
 
-## Response expectations
+## Reporting a vulnerability privately
 
-- We aim to acknowledge receipt of your report within **3–5 business days**.
-- Maintainers will investigate, assess severity, and keep you updated as a fix is prepared.
-- Please allow reasonable time to resolve the issue before any public disclosure.
+**Never publish vulnerability details, exploit steps, or sensitive findings in public GitHub Issues, Pull Requests, or Discussions.**
 
-## Scope & safe harbor
+Report suspected vulnerabilities privately via email:
 
-Please act in good faith:
+- **Proposed contact:** [gdc@paruluniversity.ac.in](mailto:gdc@paruluniversity.ac.in) *(verify active monitoring prior to adoption)*
+- **Recommended subject:** `[SECURITY] <repository-name>: <brief summary>`
 
-- Only test against repositories and environments you are authorized to access, or local copies you run yourself.
-- Do not access, modify, or exfiltrate private user data, credentials, or university infrastructure.
-- Do not perform denial-of-service testing or automated scanning against live services.
+### What to include in your report
+
+Please share enough information for maintainers to reproduce and assess the issue:
+
+- Affected repository name, branch, commit SHA, or URL.
+- Clear description of the vulnerability and potential impact.
+- Step-by-step reproduction instructions or a minimal proof of concept.
+- Relevant logs or screenshots with any unrelated personal data redacted.
+- Suggested remediation or patch ideas, if available.
+
+### What reporters should avoid disclosing publicly
+
+Until maintainers have investigated and confirmed a fix or mitigation, please avoid sharing:
+
+- Public exploit code or reproducible attack steps.
+- Screenshots containing credentials, tokens, or private user data.
+- Public announcements in GitHub Issues, Discussions, social media, or community chats.
+
+---
+
+## Responsible disclosure and maintainer handling
+
+- Reporters should act in good faith, test only against authorized or local environments, and avoid accessing, modifying, or deleting anyone else's data or performing denial-of-service testing.
+- Upon receiving a report, maintainers should acknowledge receipt, verify and reproduce the issue privately, coordinate a fix or mitigation, and keep the reporter informed of remediation status.
+- Specific response timelines and confidentiality commitments are not fixed in this document until formally approved by GDC Parul University leadership.

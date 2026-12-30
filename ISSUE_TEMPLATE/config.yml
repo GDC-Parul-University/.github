@@ -1,11 +1,11 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Community Support & Questions
+  - name: Community Support & Discussions
     url: https://github.com/GDC-Parul-University/.github/blob/main/SUPPORT.md
-    about: Looking for help, onboarding guides, or where to ask a question?
+    about: Looking for Q&A, onboarding help, or where to ask a question?
   - name: Security Vulnerability Disclosure
     url: https://github.com/GDC-Parul-University/.github/blob/main/SECURITY.md
-    about: Report a security issue privately instead of opening a public issue.
-  - name: Contributor Onboarding Guide
-    url: https://github.com/GDC-Parul-University/.github/blob/main/docs/onboarding.md
-    about: New to Git, GitHub, or GDC Parul University? Start here!
+    about: Report a security vulnerability privately instead of opening a public issue.
+  - name: Getting Started Guide
+    url: https://github.com/GDC-Parul-University/.github/blob/main/docs/getting-started.md
+    about: New to GDC Parul University? Read our newcomer onboarding guide first.

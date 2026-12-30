@@ -18,7 +18,7 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/GDC-Parul-University/.github/blob/main/CONTRIBUTING.md">Contributing guide</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/GDC-Parul-University/.github/blob/main/docs/onboarding.md">Onboarding</a>
+  <a href="https://github.com/GDC-Parul-University/.github/blob/main/docs/getting-started.md">Onboarding</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/GDC-Parul-University/.github/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a>
   &nbsp;·&nbsp;
@@ -53,7 +53,7 @@ Everyone is welcome to participate — whether you are opening your first pull r
   <img src="./assets/the-mergekeepers.jpg" width="100%" alt="The Mergekeepers — six-member core team">
 </p>
 
-Our six-member core team stewards community repositories, guides code reviews, organizes developer sprints, and creates pathways for new contributors to grow. Learn more in [The Mergekeepers charter](https://github.com/GDC-Parul-University/.github/blob/main/docs/mergekeepers.md).
+Our six-member core team stewards community repositories, guides code reviews, organizes developer sprints, and creates pathways for new contributors to grow. Learn more in [The Mergekeepers responsibilities](https://github.com/GDC-Parul-University/.github/blob/main/governance/roles-and-responsibilities.md).
 
 ## Start contributing
 
@@ -70,7 +70,7 @@ Our six-member core team stewards community repositories, guides code reviews, o
   <img src="./assets/first-contribution.jpg" width="100%" alt="Launch your first pull request with GDC Parul University">
 </p>
 
-New to Git or GitHub? Start with the [Contributor Onboarding Guide](https://github.com/GDC-Parul-University/.github/blob/main/docs/onboarding.md) or browse the [documentation hub](https://github.com/GDC-Parul-University/.github/blob/main/docs/README.md).
+New to Git or GitHub? Start with the [Getting Started Guide](https://github.com/GDC-Parul-University/.github/blob/main/docs/getting-started.md) or browse the [documentation hub](https://github.com/GDC-Parul-University/.github/blob/main/docs/README.md).
 
 ## Community health & governance
 
@@ -80,7 +80,7 @@ New to Git or GitHub? Start with the [Contributor Onboarding Guide](https://gith
 | [CODE_OF_CONDUCT.md](https://github.com/GDC-Parul-University/.github/blob/main/CODE_OF_CONDUCT.md) | Expected behavior, reporting, and community standards |
 | [SUPPORT.md](https://github.com/GDC-Parul-University/.github/blob/main/SUPPORT.md) | Where to ask questions and get help |
 | [SECURITY.md](https://github.com/GDC-Parul-University/.github/blob/main/SECURITY.md) | Private vulnerability reporting policy |
-| [docs/](https://github.com/GDC-Parul-University/.github/blob/main/docs/README.md) | Onboarding, PR workflow, and Mergekeepers documentation |
+| [docs/](https://github.com/GDC-Parul-University/.github/blob/main/docs/README.md) | Onboarding, Git/GitHub guides, and operations documentation |
 
 ## Connect
 

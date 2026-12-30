@@ -1,52 +1,86 @@
 name: Bug Report
-description: Report a reproducible bug or unexpected behavior
+description: Report a reproducible bug or unexpected behaviour in a repository
 title: "[Bug]: "
 labels: ["bug", "triage"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for taking the time to report a bug! Please share clear reproduction details so maintainers can investigate quickly.
-  - type: textarea
-    id: description
+        Thanks for reporting a bug. Please include clear reproduction details so maintainers can investigate efficiently.
+  - type: input
+    id: bug_title
     attributes:
-      label: What happened?
-      description: A clear, concise description of the bug and what you expected to happen instead.
-      placeholder: Expected X, but Y happened...
+      label: Bug summary
+      description: A concise one-line summary of the problem.
+      placeholder: "e.g., CLI crashes when config file is empty"
     validations:
       required: true
   - type: textarea
-    id: steps
+    id: description
     attributes:
-      label: Steps to reproduce
-      description: Minimal steps needed to reproduce the issue.
+      label: Description
+      description: Clear description of the bug and where it occurs.
+      placeholder: Describe what went wrong...
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction_steps
+    attributes:
+      label: Reproduction steps
+      description: Minimal step-by-step instructions to reproduce the issue.
       placeholder: |
-        1. Run '...'
+        1. Clone the repository and run '...'
         2. Pass input '...'
         3. Observe error '...'
+    validations:
+      required: true
+  - type: textarea
+    id: expected_behaviour
+    attributes:
+      label: Expected behaviour
+      description: What did you expect to happen?
+      placeholder: Expected the command to exit cleanly with...
+    validations:
+      required: true
+  - type: textarea
+    id: actual_behaviour
+    attributes:
+      label: Actual behaviour
+      description: What actually happened instead?
+      placeholder: Instead, the program raised...
     validations:
       required: true
   - type: textarea
     id: environment
     attributes:
       label: Environment
-      description: OS, runtime/language version, browser, or commit SHA (if applicable).
+      description: Operating system, runtime/language version, browser, or commit SHA.
       placeholder: |
         - OS:
-        - Runtime / Version:
+        - Language / Runtime version:
         - Browser (if applicable):
+        - Commit / Tag:
+    validations:
+      required: true
   - type: textarea
-    id: logs
+    id: screenshots_logs
     attributes:
-      label: Logs or screenshots
-      description: Relevant terminal output, stack traces, or screenshots (remove any secrets or tokens).
+      label: Screenshots or logs
+      description: Paste relevant terminal output, stack traces, or attach screenshots (remove any secrets or tokens).
       render: text
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional context
+      description: Any extra context, workarounds, or related issues.
   - type: checkboxes
     id: checks
     attributes:
       label: Pre-submission checklist
       options:
-        - label: I searched existing issues to make sure this isn't a duplicate.
+        - label: I searched existing issues to confirm this has not already been reported.
+          required: true
+        - label: I removed any passwords, tokens, or personal data from logs and screenshots.
           required: true
         - label: I agree to follow the GDC Parul University Code of Conduct.
           required: true
